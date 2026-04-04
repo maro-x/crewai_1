@@ -1,6 +1,6 @@
-# DC Generator Article & Summary Crew
+ Crew
 
-This project uses **CrewAI** to generate articles about **DC Generator types** and then summarize them, keeping the style and key points intact.
+This project uses **CrewAI** to generate articles and then summarize them, keeping the style and key points intact.
 
 ---
 
